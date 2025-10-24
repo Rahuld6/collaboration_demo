@@ -1,1 +1,2 @@
 Feature1 commit in branch
+Feature2 commit in branch
